@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Shubhanshu%20Mohan&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Salesforce%20Developer%20%7C%20CRM%20%26%20Cloud%20Solutions&descAlignY=60&descSize=18&animation=fadeIn" alt="Header Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Shubhanshu%20Mohan&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Salesforce%20Developer%20%7C%20Agentforce%20%7C%20Apex%20%7C%20LWC%20%7C%20Integrations&descAlignY=60&descSize=16&animation=fadeIn" alt="Header Banner" />
 
 <!-- Quick Badges -->
 <p>
@@ -26,39 +26,75 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Salesforce Developer** focused on building scalable, user-centric CRM solutions and cloud applications. With a strong programming foundation in **Java**, **Web Technologies**, and **C**, I enjoy turning complex business workflows into clean, automated, and maintainable systems.
+**4× Salesforce-Certified Developer** with **2+ years of experience** delivering CRM automation, custom development, **Agentforce** AI solutions, and enterprise integrations across **travel, manufacturing, agriculture, and customer service** domains.
 
-- ☁️ **Core Focus:** Salesforce Platform, Apex, Lightning Web Components (LWC), Flows & Integrations
-- 💻 **Background:** Object-Oriented Programming (Java), Front-End Web Development, and Systems Fundamentals (C)
-- 🚀 **Goal:** Crafting reliable enterprise solutions with great UI/UX and clean architecture
-- 📫 **Reach Me:** [shubhanshumohan274@gmail.com](mailto:shubhanshumohan274@gmail.com)
+- 💼 **Currently:** Software Engineer – Salesforce at **Cloud Centric Infotech Pvt. Ltd.** *(Noida, India | Feb 2025 – Present)*
+- ☁️ **Core Expertise:** Apex, Lightning Web Components (LWC), Flow Builder, Visualforce, Sales Cloud, Service Cloud, REST/SOAP APIs & SAP Integration
+- 🤖 **AI & Agentforce:** Designing Agentforce agents with custom actions, grounding, structured RFQ extraction, Account 360 briefs, and engineering drawing analysis with human-in-the-loop review
+- 🚀 **End-to-End Delivery:** Independently led client discovery, solution design, on-site workshops, UAT, and production deployments across **5+ enterprise Salesforce projects**
+- 🎓 **Education:** MCA *(KIET Group of Institutions, AKTU — 8.36 CGPA)* & B.Sc. (Hons.) Computer Science *(PGDAV College, University of Delhi — 8.33 CGPA)*
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🏆 Certifications
 
 <div align="center">
 
-### ☁️ Salesforce Ecosystem
-![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
-![Apex](https://img.shields.io/badge/Apex-1798C1?style=for-the-badge&logo=salesforce&logoColor=white)
-![LWC](https://img.shields.io/badge/Lightning_Web_Components-032D60?style=for-the-badge&logo=salesforce&logoColor=white)
-![SOQL](https://img.shields.io/badge/SOQL_%2F_SOSL-0070D2?style=for-the-badge&logo=databricks&logoColor=white)
-![Salesforce Flows](https://img.shields.io/badge/Salesforce_Flows-00A1E0?style=for-the-badge&logo=lightning&logoColor=white)
+![PD1](https://img.shields.io/badge/Salesforce_Certified-Platform_Developer_I-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
+![PD2](https://img.shields.io/badge/Salesforce_Certified-Platform_Developer_II-032D60?style=for-the-badge&logo=salesforce&logoColor=white)
+![Agentforce](https://img.shields.io/badge/Salesforce_Certified-Agentforce_Specialist-1798C1?style=for-the-badge&logo=salesforce&logoColor=white)
+![Data Cloud](https://img.shields.io/badge/Salesforce_Certified-Data_Cloud_Consultant_(Data_360)-0070D2?style=for-the-badge&logo=salesforce&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-Networking_Basics-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 
-### 💻 Languages & Web
+</div>
+
+---
+
+## 🛠️ Technical Skills
+
+<div align="center">
+
+### ☁️ Salesforce Development & Products
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
+![Apex](https://img.shields.io/badge/Apex_%26_Batch_Apex-1798C1?style=for-the-badge&logo=salesforce&logoColor=white)
+![LWC](https://img.shields.io/badge/LWC_%26_Aura-032D60?style=for-the-badge&logo=salesforce&logoColor=white)
+![Visualforce](https://img.shields.io/badge/Visualforce-0070D2?style=for-the-badge&logo=salesforce&logoColor=white)
+![Flow Builder](https://img.shields.io/badge/Flow_Builder-00A1E0?style=for-the-badge&logo=lightning&logoColor=white)
+![SOQL/SOSL](https://img.shields.io/badge/SOQL_%2F_SOSL-1798C1?style=for-the-badge&logo=databricks&logoColor=white)
+![Sales & Service Cloud](https://img.shields.io/badge/Sales_%26_Service_Cloud-032D60?style=for-the-badge&logo=salesforce&logoColor=white)
+
+### 🤖 AI, Agentforce & Integrations
+![Agentforce](https://img.shields.io/badge/Agentforce_Agents-00A1E0?style=for-the-badge&logo=openai&logoColor=white)
+![Generative AI](https://img.shields.io/badge/Generative_AI_%26_LLMs-412991?style=for-the-badge&logo=openai&logoColor=white)
+![REST & SOAP](https://img.shields.io/badge/REST_%26_SOAP_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![SAP](https://img.shields.io/badge/SAP_Integration-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+
+### 💻 Languages, Tools & DevOps
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-
-### 🧰 Developer Tools
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 
 </div>
+
+---
+
+## 🚀 Key Salesforce Projects
+
+| Project | Domain & Timeline | Highlights | Stack |
+| :--- | :--- | :--- | :--- |
+| **STIC Travel Group** | Travel *(Apr 2026 – Present)* | End-to-end Lead-to-Quotation CRM replacing Google Sheets; Apex region/product lead assignment with business hours & 2-hr escalation matrix, PDF quotes, and Outlook sync. | `Apex` `Flow` `Visualforce` `Outlook` |
+| **Padmini VNA Mechatronics** | Manufacturing *(Sep 2025 – Present)* | Field Visit Management (desktop & mobile geolocation check-in/out) + **3 Agentforce Agents** (RFQ Summary, Account 360 Summary, Engineering Drawing Analysis) with human-in-the-loop review. | `Agentforce` `GenAI` `Salesforce Mobile` `Flow` |
+| **Wave Industries** | Sugar / Service *(Jan 2026 – Mar 2026)* | Service Cloud complaint & inspection workflows, **Ozontel CTI** in-console call routing, TAT tracking, and automated escalations. | `Service Cloud` `Ozontel CTI` `Apex` `Flow` |
+| **Vikrant Group** | Manufacturing *(Jun 2025 – Dec 2025)* | **SAP REST API** integration for orders & pricing, Apex Managed Sharing security, and Visualforce Proforma Invoice/Quotation pages (~80% manual effort reduction). | `SAP` `REST APIs` `Managed Sharing` `Visualforce` |
+| **HoopMeIn** | Live Tracking *(May 2025 – Jul 2025)* | Authenticated Apex REST callouts with Named Credentials & JSON processing for real-time location sync, surfaced via custom LWC views. | `Apex REST` `LWC` `Named Credentials` |
 
 ---
 
