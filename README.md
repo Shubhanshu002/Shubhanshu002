@@ -8,13 +8,23 @@
 
 <br />
 
-<!-- Quick Action Pills (no whitespace inside <a> to prevent underline artifacts) -->
+<!-- Quick Action Buttons (Single-Row Interactive Bar) -->
 <p align="center">
-  <a href="https://www.salesforce.com/trailblazer/shubhanshumohan"><img src="https://img.shields.io/badge/Trailblazer-shubhanshumohan-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="Salesforce Trailblazer" /></a>
-  <a href="https://www.linkedin.com/in/shubhanshu-mohan-2s123/"><img src="https://img.shields.io/badge/LinkedIn-Shubhanshu%20Mohan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:shubhanshumohan274@gmail.com"><img src="https://img.shields.io/badge/Email-shubhanshumohan274%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/Shubhanshu002"><img src="https://img.shields.io/badge/GitHub-Shubhanshu002-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Shubhanshu002&style=for-the-badge&color=00A1E0&label=VIEWS" alt="Profile Views" />
+  <a href="https://www.salesforce.com/trailblazer/shubhanshumohan"><img src="https://img.shields.io/badge/Trailblazer-Profile-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white&labelColor=032D60" alt="Salesforce Trailblazer" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/shubhanshu-mohan-2s123/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=032D60" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:shubhanshumohan274@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=032D60" alt="Email" /></a>&nbsp;
+  <a href="https://github.com/Shubhanshu002?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repos-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=032D60" alt="GitHub" /></a>&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=Shubhanshu002&style=for-the-badge&color=00A1E0&labelColor=032D60&label=VIEWS" alt="Profile Views" />
+</p>
+
+<!-- Interactive Section Jump Bar -->
+<p align="center">
+  <a href="#-about-me"><code>👨‍💻 About</code></a> &nbsp;•&nbsp;
+  <a href="#-certifications"><code>🏆 Certifications</code></a> &nbsp;•&nbsp;
+  <a href="#%EF%B8%8F-technical-skills"><code>🛠️ Skills</code></a> &nbsp;•&nbsp;
+  <a href="#-featured-github-repositories"><code>📂 Repositories</code></a> &nbsp;•&nbsp;
+  <a href="#-key-enterprise-salesforce-projects"><code>🚀 Projects</code></a> &nbsp;•&nbsp;
+  <a href="#%EF%B8%8F-salesforce-impact--trailblazer-dashboard"><code>☁️ Salesforce Impact</code></a>
 </p>
 
 </div>
