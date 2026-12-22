@@ -31,7 +31,7 @@
     <td width="60%" valign="top">
       <h3>👋 Hi, I'm Shubhanshu Mohan</h3>
       <p>
-        <b>4× Salesforce-Certified Developer</b> with <b>2+ years of experience</b> delivering CRM automation, custom development, <b>Agentforce</b> AI solutions, and enterprise integrations across <b>travel, manufacturing, agriculture, and customer service</b> domains.
+        <b>5× Salesforce-Certified Developer</b> with <b>2+ years of experience</b> delivering CRM automation, custom development, <b>Agentforce</b> AI solutions, and enterprise integrations across <b>travel, manufacturing, agriculture, and customer service</b> domains.
       </p>
       <ul>
         <li>💼 <b>Current Role:</b> Software Engineer – Salesforce at <b>Cloud Centric Infotech Pvt. Ltd.</b> <i>(Noida, India | Feb 2025 – Present)</i></li>
@@ -44,7 +44,7 @@
       <h3>📌 Quick Snapshot</h3>
       <p>
         <b>📍 Location:</b> Noida, India<br />
-        <b>🏅 Certifications:</b> 4× Salesforce + Cisco<br />
+        <b>🏅 Certifications:</b> 5× Salesforce + Cisco<br />
         <b>🎯 Focus:</b> Agentforce, Apex, LWC, Integrations<br />
         <b>🎓 MCA:</b> KIET Group of Institutions (AKTU) — <i>8.36 CGPA</i><br />
         <b>🎓 B.Sc. (Hons.) CS:</b> PGDAV College, University of Delhi — <i>8.33 CGPA</i>
