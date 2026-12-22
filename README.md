@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Shubhanshu%20Mohan&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Salesforce%20Developer%20%7C%20Agentforce%20%7C%20Apex%20%7C%20LWC%20%7C%20Integrations&descAlignY=60&descSize=16&animation=fadeIn" alt="Header Banner" />
+<!-- Header Banner (Salesforce Cloud Blue Gradient) -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:032D60,50:0070D2,100:00A1E0&height=200&section=header&text=Shubhanshu%20Mohan&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Salesforce%20Developer%20%7C%20Agentforce%20%7C%20Apex%20%7C%20LWC%20%7C%20Integrations&descAlignY=60&descSize=16&animation=fadeIn" alt="Header Banner" />
 
 <!-- Animated Typing Tagline -->
 <a href="https://github.com/Shubhanshu002"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=00A1E0&center=true&vCenter=true&width=680&lines=5x+Salesforce-Certified+Developer+%7C+2%2B+Years+Experience;Building+Agentforce+AI+Agents%2C+Apex+%26+LWC+Solutions;Enterprise+CRM+Automation+%26+SAP%2FREST+Integrations" alt="Typing SVG" /></a>
@@ -143,20 +143,31 @@ Education   : MCA (KIET Group of Institutions, AKTU — 8.36 CGPA) • B.Sc. (Ho
 
 ---
 
-## 📊 GitHub Analytics
+## ☁️ Salesforce Impact & Trailblazer Dashboard
 
 <div align="center">
   <p>
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=Shubhanshu002&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00A1E0&icon_color=00A1E0" alt="Shubhanshu002 GitHub Stats" />
-    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shubhanshu002&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00A1E0" alt="Top Languages" />
+    <img src="https://img.shields.io/badge/Salesforce_Certified-5×_Certified-032D60?style=for-the-badge&logo=salesforce&logoColor=white" alt="5x Salesforce Certified" />
+    <img src="https://img.shields.io/badge/Experience-2%2B_Years-0070D2?style=for-the-badge&logo=salesforce&logoColor=white" alt="2+ Years Experience" />
+    <img src="https://img.shields.io/badge/Enterprise_Projects-5%2B_Delivered-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="5+ Enterprise Projects" />
+    <img src="https://img.shields.io/badge/Agentforce_AI-3_Agents_Built-1798C1?style=for-the-badge&logo=openai&logoColor=white" alt="3 Agentforce Agents" />
+    <img src="https://img.shields.io/badge/SAP_Automation-~80%25_Effort_Saved-032D60?style=for-the-badge&logo=sap&logoColor=white" alt="80% Effort Saved" />
   </p>
   <p>
-    <img src="https://streak-stats.demolab.com/?user=Shubhanshu002&theme=tokyonight&hide_border=true&background=0D1117&ring=00A1E0&fire=00A1E0&currStreakLabel=00A1E0" alt="GitHub Streak" />
-  </p>
-  <p>
-    <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shubhanshu002&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00A1E0&line=00A1E0&point=FFFFFF" alt="Contribution Activity Graph" />
+    <a href="https://www.salesforce.com/trailblazer/shubhanshumohan"><img src="https://img.shields.io/badge/View_Salesforce_Trailblazer_Profile-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="View Trailblazer Profile" /></a>
   </p>
 </div>
+
+> [!IMPORTANT]
+> **Salesforce Delivery Focus:** Sales Cloud · Service Cloud · Agentforce AI · Data Cloud (Data 360) · Apex & Batch Apex · LWC & Visualforce · Flow Builder · SAP & Ozontel CTI Integrations
+
+<details>
+  <summary><b>📊 GitHub Streak &amp; Contribution Stats</b></summary>
+  <br />
+  <div align="center">
+    <img src="https://streak-stats.demolab.com/?user=Shubhanshu002&theme=tokyonight&hide_border=true&background=0D1117&ring=00A1E0&fire=00A1E0&currStreakLabel=00A1E0" alt="GitHub Streak" />
+  </div>
+</details>
 
 ---
 
@@ -170,5 +181,5 @@ Education   : MCA (KIET Group of Institutions, AKTU — 8.36 CGPA) • B.Sc. (Ho
     <a href="https://github.com/Shubhanshu002"><img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
   </p>
   <br />
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=110&section=footer" alt="Footer Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00A1E0,50:0070D2,100:032D60&height=110&section=footer" alt="Footer Banner" />
 </div>
